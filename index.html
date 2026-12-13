@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCloud | Cloud Storage</title>
+  <!-- CSS connection -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">☁ MCloud</h2>
+      <p class="menu-title">MENU</p>
+      <a href="#" class="nav active" data-page="dashboard">⌂ Dashboard</a>
+      <a href="#" class="nav" data-page="files">▣ My Files</a>
+      <a href="#" class="nav" data-page="resources">◇ Resources</a>
+      <div class="sidebar-bottom">
+        <p>Cloud Storage</p>
+        <div class="progress">
+          <div id="sideProgress"></div>
+        </div>
+        <small id="sideStorage">0 MB of 100 GB used</small>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Dashboard</h1>
+          <p>Welcome to your personal cloud space.</p>
+        </div>
+        <div class="profile">MC</div>
+      </header>
+
+      <!-- Dashboard Page -->
+      <section id="dashboard" class="page">
+        <div class="welcome">
+          <div>
+            <h2>Your files, everywhere.</h2>
+            <p>Store and manage your digital resources in one place.</p>
+            <button class="primary-btn" onclick="showPage('files')">
+              Explore My Files
+            </button>
+          </div>
+          <div class="cloud-icon">☁</div>
+        </div>
+
+        <div class="stats">
+          <div class="stat-card">
+            <span>☁</span>
+            <p>Total Storage Used</p>
+            <h2 id="storageUsed">0 MB</h2>
+          </div>
+          <div class="stat-card">
+            <span>▣</span>
+            <p>Total Files</p>
+            <h2 id="totalFiles">0</h2>
+          </div>
+          <div class="stat-card">
+            <span>◈</span>
+            <p>Storage Available</p>
+            <h2 id="storageFree">100 GB</h2>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <h2>Recent Files</h2>
+          <button class="text-btn" onclick="showPage('files')">
+            View All →
+          </button>
+        </div>
+        <div id="recentFiles" class="file-list"></div>
+      </section>
+
+      <!-- Files Page -->
+      <section id="files" class="page hidden">
+        <div class="section-heading">
+          <div>
+            <h2>My Files</h2>
+            <p>Upload and manage your documents.</p>
+          </div>
+          <label class="primary-btn upload-label">
+            + Upload Files
+            <input type="file" id="fileInput" multiple hidden>
+          </label>
+        </div>
+        <input type="text" id="searchInput" class="search" placeholder="Search your files...">
+        <div id="allFiles" class="file-list"></div>
+      </section>
+
+      <!-- Resources Page -->
+      <section id="resources" class="page hidden">
+        <div class="section-heading">
+          <div>
+            <h2>Useful Resources</h2>
+            <p>Explore useful online platforms.</p>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card">
+            <h2>📚 Google Drive</h2>
+            <p>Explore Google's online storage platform.</p>
+            <a href="https://google.com" target="_blank">Visit Resource →</a>
+          </div>
+          <div class="resource-card">
+            <h2>💻 GitHub</h2>
+            <p>Store and manage your coding projects.</p>
+            <a href="https://github.com" target="_blank">Visit Resource →</a>
+          </div>
+          <div class="resource-card">
+            <h2>📝 Google Docs</h2>
+            <p>Create and manage online documents.</p>
+            <a href="https://google.com" target="_blank">Visit Resource →</a>
+          </div>
+          <div class="resource-card">
+            <h2>🎨 Canva</h2>
+            <p>Create presentations and designs.</p>
+            <a href="https://canva.com" target="_blank">Visit Resource →</a>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>© 2026 MCloud. Your Personal Cloud Storage Platform.</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- JavaScript connection -->
+  <script src="script.js"></script>
+</body>
+</html>
