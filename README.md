@@ -1,1 +1,1 @@
-# MCloud-storage-platform
+MCloud is a modern, responsive frontend application for a cloud storage platform. Designed with a focus on clean UI/UX and smooth interactivity, it allows users to navigate folders, organize files, preview media, and track storage usage through an intuitive dashboard.
